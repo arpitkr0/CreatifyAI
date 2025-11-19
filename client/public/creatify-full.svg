@@ -1,0 +1,28 @@
+<svg width="265" height="60" viewBox="0 0 265 60" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Butterfly Icon -->
+  <path d="M30 30 C15 23 15 10 30 10 C38 10 45 17 45 25 
+           C45 17 52 10 60 10 C75 10 75 23 60 30 
+           C75 37 75 50 60 50 C52 50 45 43 45 35 
+           C45 43 38 50 30 50 C15 50 15 37 30 30Z"
+        fill="#5044E5"/>
+
+  <!-- Creatify -->
+  <text x="88" y="38"
+        font-family="Inter, sans-serif"
+        font-size="30"
+        font-weight="700"
+        fill="#5044E5">
+    Creatify
+  </text>
+
+  <!-- AI (same color now) -->
+  <text x="198" y="38"
+        font-family="Inter, sans-serif"
+        font-size="30"
+        font-weight="700"
+        fill="#5044E5">
+    AI
+  </text>
+
+</svg>
